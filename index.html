@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shinya | Portfolio</title>
+    <meta name="description" content="Shinyaの自己紹介ページです。ものづくり、アート、先端技術への興味と、AIへの向き合い方をまとめています。">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Three.js Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Main Content -->
+    <div class="content">
+        <header class="section intro-section fade-in">
+            <div class="avatar-container">
+                <img src="avatar.png" alt="Shinya's Avatar" class="avatar">
+            </div>
+            <h1 class="title">Hello, I'm <span class="highlight">Shinya</span>.</h1>
+            <p class="subtitle">Creator / Tinkerer</p>
+        </header>
+
+        <main>
+            <section class="section fade-in">
+                <h2 class="section-title">About Me</h2>
+                <div class="card">
+                    <p>得意なことは<strong>「ものづくり」</strong>。<br>興味があることは<strong>「アートや先端技術」</strong>です。</p>
+                </div>
+            </section>
+
+            <section class="section fade-in">
+                <h2 class="section-title">AI & Me</h2>
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>自分にとってAIとは？</h3>
+                        <p><strong>先生</strong>であり、<strong>同僚</strong>のような存在です。</p>
+                    </div>
+                    <div class="card">
+                        <h3>今後AIとどう向き合いたいか</h3>
+                        <p><strong>相棒</strong>として向き合いたいです。</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section fade-in">
+                <h2 class="section-title">Challenge</h2>
+                <div class="card">
+                    <h3>この授業を通して挑戦したいこと</h3>
+                    <p>
+                        PCで完結する作業だけではなく、物理世界にアクションを起こすモノを作ってみたいです。<br>
+                        インタラクションするアート作品的なものを、AIを使って作ってみたいです。
+                    </p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer fade-in">
+            <p>&copy; 2026 Shinya. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
